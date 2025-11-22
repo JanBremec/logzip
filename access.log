@@ -1,0 +1,1078 @@
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2
+2025-02-01T10:00:00.070Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=PUT
+2025-02-01T10:00:00.074Z INFO item-service Updated item fields=3 latency_ms=3 id=388
+2025-02-01T10:00:00.075Z INFO api-gateway Response sent status=200 latency_ms=5
+2025-02-01T10:00:00.078Z INFO cache Redis DEL key=item:388
+2025-02-01T10:00:00.081Z INFO api-gateway Request received ip=192.168.0.21 path=/v1/items/388 method=GET
+2025-02-01T10:00:00.084Z INFO item-service Fetched item id=388 db_latency_ms=2
+2025-02-01T10:00:00.085Z INFO api-gateway Response sent status=200 latency_ms=4
+2025-02-01T10:00:00.090Z INFO api-gateway Request received ip=192.168.0.40 path=/v1/jobs/start method=POST
+2025-02-01T10:00:00.093Z INFO job-service Created job type=training id=55177
+2025-02-01T10:00:00.096Z INFO queue Enqueued job queue=train id=55177
+2025-02-01T10:00:00.097Z INFO api-gateway Response sent status=202 latency_ms=7
+2025-02-01T10:00:00.102Z INFO train-worker Starting job model=nlp_v3 id=55177
+2025-02-01T10:00:00.150Z INFO train-worker Epoch complete time_ms=48 loss=0.442 epoch=1
+2025-02-01T10:00:00.198Z INFO train-worker Epoch complete time_ms=47 loss=0.391 epoch=2

@@ -1,0 +1,10 @@
+[08:00:01] AUTH INFO: User 1024 successfully logged in
+[08:00:03] PAYMENTS WARN: Transaction 5012 delayed by 452ms
+[08:00:05] DB ERROR: Connection to db-prod-01 failed on attempt 3
+[08:00:07] CACHE INFO: Cache hit for key 'user_profile_1024'
+[08:00:09] API INFO: POST /orders received from user 1024
+[08:00:11] SCHEDULER DEBUG: Task 78 scheduled to run at 08:15
+[08:00:13] STORAGE ERROR: Upload failed for file 'report.pdf' by user 1024
+[08:00:15] NOTIFICATIONS INFO: Push sent to user 1024 (reminder)
+[08:00:17] NETWORK WARN: High latency detected: 320ms
+[08:00:19] DB ERROR: Timeout executing query UPDATE orders SET status='processed' WHERE id=305

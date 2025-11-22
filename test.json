@@ -1,0 +1,2 @@
+{"timestamp": "2025-02-01T10:00:00Z", "level": "INFO", "message": "User logged in", "user_id": 1024}
+{"timestamp": "2025-02-01T10:00:01Z", "level": "ERROR", "message": "DB Connection failed", "retry": 3}

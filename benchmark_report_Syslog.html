@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Log Compression Benchmark</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; }
+        .chart-container { position: relative; height: 300px; margin-bottom: 40px; }
+        h1 { text-align: center; }
+        .stats { margin-top: 20px; border-collapse: collapse; width: 100%; }
+        .stats th, .stats td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        .stats th { background-color: #f2f2f2; }
+    </style>
+</head>
+<body>
+    <h1>Log Compression Benchmark Results</h1>
+    
+    <div class="chart-container">
+        <canvas id="ratioChart"></canvas>
+    </div>
+    
+    <div class="chart-container">
+        <canvas id="timeChart"></canvas>
+    </div>
+
+    <h2>Detailed Statistics</h2>
+    <table class="stats">
+        <tr>
+            <th>Compressor</th>
+            <th>Ratio (%)</th>
+            <th>Compress Time (s)</th>
+            <th>Decompress Time (s)</th>
+        </tr>
+<tr><td>LogZip</td><td>14.10%</td><td>6.079</td><td>0.092</td></tr><tr><td>gzip -9</td><td>11.68%</td><td>0.010</td><td>0.000</td></tr><tr><td>bzip2 -9</td><td>7.92%</td><td>0.010</td><td>0.004</td></tr><tr><td>xz -9</td><td>10.44%</td><td>0.035</td><td>0.002</td></tr>
+    </table>
+
+    <script>
+        const labels = ['LogZip', 'gzip -9', 'bzip2 -9', 'xz -9'];
+        
+        new Chart(document.getElementById('ratioChart'), {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Compression Ratio (% of original size - Lower is Better)',
+                    data: [14.101990121602496, 11.680771785910284, 7.921492735622889, 10.435862626729442],
+                    backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+
+        new Chart(document.getElementById('timeChart'), {
+            type: 'bar',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: 'Compression Time (s)',
+                    data: [6.079298973083496, 0.00952005386352539, 0.010161161422729492, 0.03474092483520508],
+                    backgroundColor: 'rgba(255, 99, 132, 0.5)',
+                    borderColor: 'rgba(255, 99, 132, 1)',
+                    borderWidth: 1
+                }, {
+                    label: 'Decompression Time (s)',
+                    data: [0.09216809272766113, 0.0002338886260986328, 0.0037069320678710938, 0.0023529529571533203],
+                    backgroundColor: 'rgba(75, 192, 192, 0.5)',
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: { y: { beginAtZero: true } }
+            }
+        });
+    </script>
+</body>
+</html>
